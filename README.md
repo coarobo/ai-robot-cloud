@@ -17,6 +17,7 @@ This fork, renamed `ai-robot-cloud`, features minor corrections and enhancements
 ## 🚀 Initial Setup
 
 The scripts expect an x86_64 machine with Docker, an NVIDIA GPU, and the home folder `/home/ubuntu`, such as an Ubuntu instance on AWS.
+The machine also needs the NVIDIA driver in the version that `docker/Dockerfile` sets, since the image installs this driver without its kernel module.
 
 1. Clone the repository under `/home/ubuntu/catkin_ws/src`, where `run.sh` looks for it:
    ```bash
