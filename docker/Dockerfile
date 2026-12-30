@@ -2,7 +2,7 @@ FROM registry.gitlab.com/coarobo/panasonic/ai-robot-desktop/ai-robot-image:lates
 
 ENV DEBIAN_FRONTEND=noninteractive
 
-# NVIDIAのドライバをインストールする例 ２) バージョンを指定してインストール
+# バージョンを指定してNVIDIAのドライバをインストール
 # 参考：https://gitlab.com/nvidia/container-images/driver/-/blob/master/ubuntu18.04/Dockerfile
 ARG BASE_URL=https://us.download.nvidia.com/tesla
 ARG DRIVER_VERSION=450.80.02
